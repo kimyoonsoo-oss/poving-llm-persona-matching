@@ -1,0 +1,20 @@
+# Data, models and generated indexes
+data/
+models/
+rag_index/
+*.gguf
+*.safetensors
+*.faiss
+*.pkl
+*.jsonl
+*.zip
+*.part0
+# Python and local configuration
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.vscode/
+.claude/
+.deepeval/

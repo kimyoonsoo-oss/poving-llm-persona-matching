@@ -1,0 +1,10 @@
+numpy
+pandas
+faiss-cpu
+sentence-transformers
+tqdm
+llama-cpp-python
+torch
+transformers
+scikit-learn
+notebook
